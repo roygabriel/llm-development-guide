@@ -1,3 +1,5 @@
+# Step 4: Execution & Commits
+
 With your plan, prompts, and work-notes structure in place, it's time to execute. This phase is about disciplined implementation with continuous documentation.
 
 ---

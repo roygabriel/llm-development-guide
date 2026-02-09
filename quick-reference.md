@@ -20,9 +20,9 @@ A single-page reference for the LLM development workflow. Print this or keep it 
 
 | Task Type | Model Tier | Examples |
 | --- | --- | --- |
-| Planning, architecture, debugging | **Flagship** | Opus, GPT-4 |
-| Implementation with references | **Mid-tier** | Sonnet, GPT-4o |
-| Boilerplate, syntax, simple tasks | **Fast** | Haiku, GPT-4o-mini |
+| Planning, architecture, debugging | **Flagship** | Claude Opus / Sonnet 4.5, GPT-4o, Gemini 2.0 Pro |
+| Implementation with references | **Mid-tier** | Claude Sonnet 3.5, GPT-4o-mini, Gemini 2.0 Flash |
+| Boilerplate, syntax, simple tasks | **Fast** | Claude Haiku, GPT-4.1-mini/nano, Gemini Flash Lite |
 
 **Rule:** If you're fighting the output, upgrade the model.
 
@@ -174,8 +174,8 @@ Refs: work-notes/phase-X.md
 
 ## Quick Links
 
-- Security: What not to share
-- Models: Selection checklist
-- Pitfalls: Top 10 mistakes
-- Templates: Copy-paste starters
-- Handoffs: Team collaboration
+- [Security: What not to share](security-sensitive-data.md)
+- [Models: Selection checklist](right-model.md)
+- [Pitfalls: Top 10 mistakes](pitfalls-troubleshooting.md)
+- [Templates: Copy-paste starters](templates-checklists.md)
+- [Handoffs: Team collaboration](team-collab.md)

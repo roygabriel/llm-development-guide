@@ -1,3 +1,5 @@
+# Choosing the Right Model
+
 Model selection is one of the most overlooked aspects of LLM-assisted development. Using the wrong model for a task doesn't just affect quality — it has real consequences for your time, budget, and codebase.
 
 ---
@@ -17,9 +19,26 @@ Both approaches waste resources. The goal is **matching model capability to task
 
 | Tier | Characteristics | Examples | Relative Cost |
 | --- | --- | --- | --- |
-| **Flagship** | Highest reasoning, best at novel problems, strongest instruction following | Claude Opus, GPT-4, Gemini Ultra | $$$ (10-30x base) |
-| **Mid-tier** | Strong general performance, good for structured tasks with clear patterns | Claude Sonnet, GPT-4o, Gemini Pro | $$ (2-5x base) |
-| **Fast/Cheap** | Quick responses, good for simple tasks, higher error rate on complex work | Claude Haiku, GPT-4o-mini, Gemini Flash | $ (baseline) |
+| **Flagship** | Highest reasoning, best at novel problems, strongest instruction following | Claude Opus / Sonnet 4.5, GPT-4o, Gemini 2.0 Pro | $$$ (10-30x base) |
+| **Mid-tier** | Strong general performance, good for structured tasks with clear patterns | Claude Sonnet 3.5, GPT-4o-mini, Gemini 2.0 Flash | $$ (2-5x base) |
+| **Fast/Cheap** | Quick responses, good for simple tasks, higher error rate on complex work | Claude Haiku, GPT-4.1-mini/nano, Gemini Flash Lite | $ (baseline) |
+
+*Model capabilities shift frequently. Focus on the tier characteristics (reasoning depth, speed, cost) rather than specific model names when making selection decisions.*
+
+---
+
+## Choosing Your Interface
+
+The model tier matters, but so does how you interact with it:
+
+| Interface | Best For | Examples |
+|-----------|----------|---------|
+| **Web UI** | Exploration, brainstorming, one-off questions | ChatGPT, Claude.ai, Gemini |
+| **IDE Integration** | Inline code completion, small edits, context-aware suggestions | GitHub Copilot, Cursor, Cody |
+| **CLI Agent** | Multi-file changes, project-wide refactors, workflow execution | Claude Code, Aider, Codex CLI |
+| **API** | Automation, batch processing, custom tooling | Direct API calls, LangChain |
+
+**Rule of thumb:** Use the interface that gives the LLM the most relevant context with the least effort from you.
 
 ---
 

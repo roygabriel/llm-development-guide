@@ -9,7 +9,7 @@ This workflow scales cleanly from small tasks to large system migrations. The ke
 | Dimension | Small | Medium | Large |
 | --- | --- | --- | --- |
 | Duration | Hours to 2 days | 1-2 weeks | Multi-week |
-| Files | Single [PLAN.md](http://PLAN.md) | plan/ directory | Phased sub-directories |
+| Files | Single `PLAN.md` | plan/ directory | Phased sub-directories |
 | Phases | 2-3 | 4-6 | 10+ with sub-phases |
 | Parallelization | None | Optional | Recommended |
 | Team size | 1 person | 1-2 people | Multiple contributors |

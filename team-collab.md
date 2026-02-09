@@ -278,7 +278,7 @@ Maintain a conventions doc that LLM prompts can reference:
 - Minimum coverage: 80%
 ```
 
-Include this in prompts: "Follow the conventions in docs/[conventions.md](http://conventions.md)"
+Include this in prompts: "Follow the conventions in `docs/conventions.md`"
 
 ---
 

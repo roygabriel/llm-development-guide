@@ -143,7 +143,7 @@ Please:
 
 ## Step 1: Generated Plan
 
-**File: `plan/[namespace-workflow.md](http://namespace-workflow.md)`**
+**File: `plan/namespace-workflow.md`**
 
 ```markdown
 # Namespace Creation Workflow Plan
@@ -196,7 +196,7 @@ Please:
 
 ## Step 2: Generated Prompts
 
-**File: `prompts/[phase-1-activities.md](http://phase-1-activities.md)`**
+**File: `prompts/phase-1-activities.md`**
 
 ```markdown
 # Phase 1 — Activity Definitions
@@ -246,7 +246,7 @@ Update work-notes/phase-1-activities.md with:
 One commit per activity. Wait for approval between each.
 ```
 
-**File: `prompts/[phase-2-workflow.md](http://phase-2-workflow.md)`**
+**File: `prompts/phase-2-workflow.md`**
 
 ```markdown
 # Phase 2 — Workflow Implementation
@@ -316,7 +316,7 @@ Commit after:
 
 ## Step 3: Work Notes Example
 
-**File: `work-notes/[phase-1-activities.md](http://phase-1-activities.md)`**
+**File: `work-notes/phase-1-activities.md`**
 
 ```markdown
 # Phase 1 — Activities

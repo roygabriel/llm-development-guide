@@ -1,3 +1,5 @@
+# Common Pitfalls & Troubleshooting
+
 This page covers the mistakes we see most often when using LLMs for development work, and how to avoid or fix them.
 
 ---

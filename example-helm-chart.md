@@ -94,7 +94,7 @@ Please:
 
 ## Step 1: Generated Plan
 
-**File: `plan/[phase-1-analysis.md](http://phase-1-analysis.md)`**
+**File: `plan/phase-1-analysis.md`**
 
 ```markdown
 # metrics-gateway Helm Chart Plan
@@ -163,7 +163,7 @@ Please:
 
 ## Step 2: Generated Prompts
 
-**File: `prompts/[phase-2-scaffold.md](http://phase-2-scaffold.md)`**
+**File: `prompts/phase-2-scaffold.md`**
 
 ```markdown
 # Phase 2 — Chart Scaffold
@@ -213,7 +213,7 @@ After each file, propose a commit message and wait for approval.
 - Work-notes updated
 ```
 
-**File: `prompts/[phase-3-resources.md](http://phase-3-resources.md)`**
+**File: `prompts/phase-3-resources.md`**
 
 ```markdown
 # Phase 3 — Core Resources
@@ -265,7 +265,7 @@ One commit per resource template. Wait for approval between each.
 
 ## Step 3: Work Notes Structure
 
-**File: `work-notes/[phase-2-scaffold.md](http://phase-2-scaffold.md)`**
+**File: `work-notes/phase-2-scaffold.md`**
 
 ```markdown
 # Phase 2 — Chart Scaffold

@@ -1,3 +1,5 @@
+# Step 1: Planning
+
 The first step in any LLM-assisted development is turning a vague task into a **clear, ordered plan**. This isn't optional — it's the foundation everything else builds on.
 
 ---
@@ -35,8 +37,8 @@ Please:
 
 | Effort Level | Plan Structure | Example |
 | --- | --- | --- |
-| Small (1-2 days) | Single [`PLAN.md`](http://PLAN.md) | Add a new API endpoint |
-| Medium (1-2 weeks) | [`PLAN.md`](http://PLAN.md)  • Phase sections | New microservice |
+| Small (1-2 days) | Single `PLAN.md` | Add a new API endpoint |
+| Medium (1-2 weeks) | `PLAN.md`  • Phase sections | New microservice |
 | Large (multi-week) | Multiple phase files in `plan/` | Platform migration |
 
 **The rule:** If a single file would exceed ~200 lines, split it.

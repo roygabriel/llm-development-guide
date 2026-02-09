@@ -31,9 +31,9 @@ Not all models are equal. Using the wrong model has real consequences:
 
 **Rule of thumb:**
 
-- **Flagship models** (Opus, GPT-4) → Planning, architecture, debugging, novel problems
-- **Mid-tier models** (Sonnet, GPT-4o) → Implementation with clear patterns and references
-- **Fast models** (Haiku, GPT-4o-mini) → Boilerplate, syntax questions, simple tasks
+- **Flagship models** (Claude Opus / Sonnet 4.5, GPT-4o, Gemini 2.0 Pro) → Planning, architecture, debugging, novel problems
+- **Mid-tier models** (Claude Sonnet 3.5, GPT-4o-mini, Gemini 2.0 Flash) → Implementation with clear patterns and references
+- **Fast models** (Claude Haiku, GPT-4.1-mini/nano, Gemini Flash Lite) → Boilerplate, syntax questions, simple tasks
 
 See the **Choosing the Right Model** page for detailed guidance, cost analysis, and a selection checklist.
 
@@ -63,7 +63,7 @@ Each artifact reduces cognitive load and prevents context loss. The LLM becomes 
 
 **For small tasks (hours to 1-2 days):**
 
-1. Create a single [PLAN.md](http://PLAN.md)
+1. Create a single `PLAN.md`
 2. Execute with session notes
 3. Commit after each logical unit
 
@@ -99,42 +99,42 @@ Each artifact reduces cognitive load and prevents context loss. The LLM becomes 
 
 ## Start Here
 
-[Quick Reference Card](https://www.notion.so/Quick-Reference-Card-302d31d12be2812c916df13fd0988668?pvs=21)
+[Quick Reference Card](quick-reference.md)
 
-[Security & Sensitive Data](https://www.notion.so/Security-Sensitive-Data-302d31d12be28127a1c8fae563b71ae0?pvs=21)
+[Security & Sensitive Data](security-sensitive-data.md)
 
-[Choosing the Right Model](https://www.notion.so/Choosing-the-Right-Model-302d31d12be28122be3cd384907fb924?pvs=21)
+[Choosing the Right Model](right-model.md)
 
-[When LLMs Aren't the Answer](https://www.notion.so/When-LLMs-Aren-t-the-Answer-302d31d12be2816d911bfe2f01a895e7?pvs=21)
+[When LLMs Aren't the Answer](when-llms-are-not-right.md)
 
 ## The Workflow
 
-[Step 1: Planning](https://www.notion.so/Step-1-Planning-302d31d12be2814ba4c3e593182dbcf8?pvs=21)
+[Step 1: Planning](step-1-planning.md)
 
-[Step 2: Prompt Documents](https://www.notion.so/Step-2-Prompt-Documents-302d31d12be2817fabcad488f1279450?pvs=21)
+[Step 2: Prompt Documents](step-2-prompt-docs.md)
 
-[Step 3: Session Management](https://www.notion.so/Step-3-Session-Management-302d31d12be28195b64be29c3c02d1b6?pvs=21)
+[Step 3: Session Management](step-3-session-manage.md)
 
-[Step 4: Execution & Commits](https://www.notion.so/Step-4-Execution-Commits-302d31d12be281339d2cd3a84bcef057?pvs=21)
+[Step 4: Execution & Commits](step-4-execute-commit.md)
 
-[Step 5: Scaling the Workflow](https://www.notion.so/Step-5-Scaling-the-Workflow-302d31d12be2819dbf4ee5077bc78247?pvs=21)
+[Step 5: Scaling the Workflow](step-5-scaling-workflow.md)
 
 ## Team & Operations
 
-[Team Collaboration Patterns](https://www.notion.so/Team-Collaboration-Patterns-302d31d12be28112ade5d45cebd89208?pvs=21)
+[Team Collaboration Patterns](team-collab.md)
 
-[Common Pitfalls & Troubleshooting](https://www.notion.so/Common-Pitfalls-Troubleshooting-302d31d12be2814b955cff00336a2a07?pvs=21)
+[Common Pitfalls & Troubleshooting](pitfalls-troubleshooting.md)
 
-[Measuring Success](https://www.notion.so/Measuring-Success-302d31d12be28165b7d8d696a84ab369?pvs=21)
+[Measuring Success](measuring-success.md)
 
 ## Worked Examples
 
-[Example: Helm Chart](https://www.notion.so/Example-Helm-Chart-302d31d12be28174bc95d5469e8f1c6d?pvs=21)
+[Example: Helm Chart](example-helm-chart.md)
 
-[Example: Ansible to Temporal](https://www.notion.so/Example-Ansible-to-Temporal-302d31d12be281e7a6b5d230a7b4de39?pvs=21)
+[Example: Ansible to Temporal](example-ansible-temporal.md)
 
 ## Resources
 
-[Templates & Checklists](https://www.notion.so/Templates-Checklists-302d31d12be281bb94cdf561faa47475?pvs=21)
+[Templates & Checklists](templates-checklists.md)
 
-[Building a Prompt Library](https://www.notion.so/Building-a-Prompt-Library-302d31d12be2815491e8ee216644d78a?pvs=21)
+[Building a Prompt Library](building-prompt-library.md)

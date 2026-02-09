@@ -446,7 +446,7 @@ End with:
 
 ### Contribution Guidelines
 
-Include in your [CONTRIBUTING.md](http://CONTRIBUTING.md):
+Include in your `CONTRIBUTING.md`:
 
 ```markdown
 # Contributing to the Prompt Library
@@ -582,8 +582,8 @@ Useful for: cleanup, modernization, standardization
 ## Getting Started Checklist
 
 - [ ]  Create prompt-library directory in your repo
-- [ ]  Add [README.md](http://README.md) with usage instructions
-- [ ]  Add [CONTRIBUTING.md](http://CONTRIBUTING.md) with guidelines
+- [ ]  Add `README.md` with usage instructions
+- [ ]  Add `CONTRIBUTING.md` with guidelines
 - [ ]  Create initial directory structure
 - [ ]  Identify 5 most common tasks
 - [ ]  Write first 5 prompts using the template

@@ -1,3 +1,5 @@
+# When LLMs Aren't the Answer
+
 LLMs are powerful tools, but they're not always the right tool. Knowing when to skip LLM assistance saves time and produces better outcomes.
 
 ---
@@ -345,7 +347,7 @@ Some tasks benefit from partial LLM assistance:
 
 ---
 
-## Key Takeaways
+## Key Takeaways for Model Fit
 
 1. **Small tasks are often faster manually** — Don't over-engineer simple changes
 2. **LLMs can't execute or observe** — They reason about code, not runtime

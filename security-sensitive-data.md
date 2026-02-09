@@ -116,7 +116,7 @@ data:
 
 1. Search for common patterns: `key=`, `token=`, `password=`, `@` (emails)
 2. Redact or replace sensitive values
-3. Use generic identifiers: `user_123` instead of [`john.smith@company.com`](mailto:john.smith@company.com)
+3. Use generic identifiers: `user_123` instead of `john.smith@company.com`
 
 ---
 
@@ -217,14 +217,14 @@ Before sending any prompt, review for:
 
 - [ ]  **API keys or tokens** - Even partial keys can be dangerous
 - [ ]  **Passwords or secrets** - Including environment variables
-- [ ]  **Internal hostnames** - [`prod-db.internal.company.com`](http://prod-db.internal.company.com)
+- [ ]  **Internal hostnames** - `prod-db.internal.company.com`
 - [ ]  **IP addresses** - Internal network ranges
 - [ ]  **Email addresses** - Especially customer emails
 - [ ]  **Personal names** - When combined with other context
 - [ ]  **Company-specific terms** - That reveal strategy or unreleased work
 - [ ]  **File paths** - That reveal infrastructure details
 - [ ]  **Database contents** - Any real records
-- [ ]  **Credentials in URLs** - [`https://user:pass@host`](https://user:pass@host)
+- [ ]  **Credentials in URLs** - `https://user:pass@host`
 
 ---
 
@@ -237,9 +237,9 @@ When you need to share code but it contains sensitive elements:
 1. **Copy the code**
 2. **Create a sanitized version:**
     - Replace credentials with `<CREDENTIAL_TYPE>`
-    - Replace internal hostnames with [`internal-service.example.com`](http://internal-service.example.com)
+    - Replace internal hostnames with `internal-service.example.com`
     - Replace real IPs with RFC 5737 documentation IPs (`192.0.2.x`, `198.51.100.x`, `203.0.113.x`)
-    - Replace emails with [`user@example.com`](mailto:user@example.com)
+    - Replace emails with `user@example.com`
     - Replace company names with generic terms
 3. **Verify the sanitized version** still demonstrates the problem
 4. **Share the sanitized version**
@@ -253,9 +253,9 @@ Consider creating a sanitization script for common patterns:
 # sanitize.sh - Remove common sensitive patterns
 
 sed -E '
-  s/password[=:][^]*/password=REDACTED/gi
-  s/api[_-]?key[=:][^]*/api_key=REDACTED/gi
-  s/token[=:][^]*/token=REDACTED/gi
+  s/password[=:][^ ]*/password=REDACTED/gi
+  s/api[_-]?key[=:][^ ]*/api_key=REDACTED/gi
+  s/token[=:][^ ]*/token=REDACTED/gi
   s/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/user@example.com/g
   s/([0-9]{1,3}\.){3}[0-9]{1,3}/192.0.2.1/g
 ' "$1"

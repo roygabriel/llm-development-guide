@@ -1,3 +1,5 @@
+# Measuring Success
+
 How do you know if LLM-assisted development is actually helping your team? This page covers what to measure, what signals to look for, and how to communicate value.
 
 ---
