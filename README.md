@@ -41,13 +41,18 @@ See the **Choosing the Right Model** page for detailed guidance, cost analysis, 
 
 ## The Core Workflow
 
-```mermaid
-flowchart TD
-    A[Idea / Requirement] --> B["LLM creates plan/ &ensp; ⬅ Use flagship model"]
-    B --> C["LLM creates prompts/ &ensp; ⬅ Use flagship model"]
-    C --> D[LLM scaffolds work-notes/]
-    D --> E["LLM executes tasks &ensp; ⬅ Mid-tier usually sufficient"]
-    E --> F[Commit after each completed task]
+```
+Idea / Requirement
+       ↓
+LLM creates plan/        ← Use flagship model
+       ↓
+LLM creates prompts/     ← Use flagship model  
+       ↓
+LLM scaffolds work-notes/
+       ↓
+LLM executes tasks       ← Mid-tier usually sufficient
+       ↓
+Commit after each completed task
 ```
 
 Each artifact reduces cognitive load and prevents context loss. The LLM becomes your planning partner, prompt engineer, implementer, and technical scribe.
